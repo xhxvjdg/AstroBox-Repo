@@ -1,4 +1,4 @@
- ����:��[=��+5��P=c�c��|�C���<\��
+ 3GA�g�����k�+9��l,V���@[���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -577,7 +577,7 @@ force_paidp�
 tonxinyuan2e949029:media/icon.pngBmedia/容器 24.pngJ简约J指针J	自定义J	多配色RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb10pb
 force_paidp�
-com.arknights.gpoor.gacha明日方舟抽卡模拟	quick_app"	SXM081115*+astrobox-resource-com-arknights-gpoor-gacha2ca1d094:media/logo.pngBmedia/1-small.pngJ明日方舟J抽卡J银灰J	能天使RxiaomiZxmb10pZxmb9pp�
+com.arknights.gpoor.gacha明日方舟抽卡模拟	quick_app"	SXM081115*+astrobox-resource-com-arknights-gpoor-gacha2be98eb4:media/logo.pngBmedia/1-small.pngJ明日方舟J抽卡J银灰J	能天使RxiaomiZxmb10pZxmb9pp�
 979842555965SEXTANT M3 SHAPES	watchface"	DevonStee*astrobox-resource-9798425559652953312b:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJ小米J谷歌JMDJGoogleJMaterial DesignJMaterial YouJPixelJAndroidJ安卓JグーグルJマテリアルデザインJ
 Material 3JshapesJMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
 Mi Band 10JXiaomi Smart Band 10J小米手环10J
@@ -4009,4 +4009,10 @@ xmrw5xringZxmrw6Zxmb11Zxmb11nfcp�
 xmrw5xringZxmrw6b
 force_paidp�
 com.meihualu.xujing墟境	quick_app"	YHY110926*111132cadbf4a:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
-force_paidp
+force_paidp�
+com.meihualu.kimi君与彼女与彼女之恋	quick_app"	YHY110926*1111526a21763:(media/君与彼女-应用图标-512.webpB<media/君与彼女-官方加载画面-3x2-1800x1200 (1).webpJgalJ	美少女J移植RxiaomiZxmb10pZxmb9pb
+force_paidp�
+cc.kealnb.worldhistory世界历史册	quick_app"Weal445*(astrobox-resource-cc-kealnb-worldhistory248de5e9:media/15116.pngBmedia/15113.pngJ历史J历史事件查询J全球事件RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
+force_paidp�
+com.linote.games游戏合集	quick_app"linote99*"astrobox-resource-com-linote-games2dbb0e3f:media/1000037555.pngBmedia/1000037583.pngJ游戏J2048J	贪吃蛇J	井字棋J记忆翻牌RxiaomiZxmb10pZxmb9pp

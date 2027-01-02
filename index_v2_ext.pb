@@ -1,4 +1,4 @@
- r��}c��w,*�S������Rc��B����~�
+ ��܄�" ,����|�S"׸q����9��Y��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3938,10 +3938,7 @@ xmws4xringZxmws441Zxmws4Zxmb11Zxmb11nfcZxmws541b
 force_paidp�
 com.komoridev.watermelon合成大西瓜	quick_app"	KomoriDev*kovela-watermelon2c61b60c:media/logo.pngBmedia/cover.pngJ趣味J游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw6Zxmrw5Z
 xmrw5xringZxmws5Zxmws541Zxmws4Zxmws441Z
-xmws4xringZxmws3bpaidp�
-cc.kealnb.yanggrass羊了个羊	quick_app"Weal445*%astrobox-resource-cc-kealnb-yanggrass2985e0c2: media/羊了个羊-主图标.pngB media/羊了个羊-宣传图.pngJ羊了个羊J三消J卡通J卡牌J策略解谜RxiaomiZ
-xmrw5xringZxmrw6Zxmrw5Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
+xmws4xringZxmws3bpaidp�
 com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2658874f:$media/无标题15_20261225222949.pngB$media/无标题26_20261225231847.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9p�
@@ -4636,10 +4633,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.bandrush.racer极速狂飙	quick_app"
 Wildchiken*BandRush_AstroBox_Release288ee6ec:media/icon.pngBmedia/cover.pngJ游戏J赛车J竞速J离线JKernRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
-io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard286558f8:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse26af1ca6:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
@@ -4685,9 +4678,7 @@ force_paidp�
 force_paidp�
 com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch2977e59d:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
-force_paidp�
-com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic262b9e11:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
-xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
+force_paidp�
 com.duskwood.warden方块尸潮	quick_app"guoxinyangnb-png*%astrobox-resource-com-duskwood-warden2292ce24:media/13478.webpBmedia/13477.pngJ僵尸JmcJ射击RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidj
@@ -4949,8 +4940,17 @@ force_paidp�
 force_paidp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2a4cfac5:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
-com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game29b39238:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
+com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game2fef084b:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
 force_paidp�
 	pocket_qa口袋问答	quick_app"xhxvjdg*astrobox-resource-pocket_qa2ed25327:media/icon.webpBmedia/cover.webpJAIJ本地部署J搞机RxiaomiZxmb10pb
 force_paidp�
-979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262d365bc5:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6Zxmb9pp
+979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262d365bc5:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6Zxmb9pp�
+io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard26d3d299:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Zxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+cc.kealnb.yanggrass羊了个羊	quick_app"Weal445*%astrobox-resource-cc-kealnb-yanggrass2ae2f892: media/羊了个羊-主图标.pngB media/羊了个羊-宣传图.pngJ羊了个羊J三消J卡通J卡牌J策略解谜RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11nfcZxmb9Zxmb11b
+force_paidp�
+com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic239d9cd4:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
+xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p
